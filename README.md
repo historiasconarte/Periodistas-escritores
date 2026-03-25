@@ -1,1 +1,3 @@
 # Periodistas-escritores
+Abella Caprile. Margarita
+Poetisa, prosista y periodista. Nació en Buenos Aires, el 5 de agosto de 1901, hija de don Eduardo Abella y de doña Margarita Delfina Caprile, bisnieta del general Mitre. Cursó sus estudios primarios en la Escuela Casto Munita, del bajo de Belgrano, de 1907 a 1910. Luego pasó a ser pupila en el Colegio del Sagrado Corazón, de Almagro. Entonces empezó a escribir sus primeros versos, que enviaba a su abuela, quién en 1917 los hizo imprimir con el título de Ensayos. Algunas de sus composiciones pasaron a integrar su libro Nieve, inspirado en el día que nevó por primera vez en Buenos Aires (22-VI-1918). 
